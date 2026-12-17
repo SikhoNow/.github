@@ -24,6 +24,11 @@ SikhoNow is an Indian ed-tech that teaches data analysis to college students and
 | **Data analyst roadmap**: stage-by-stage path for students and freshers in India | [SikhoNow/data-analyst-roadmap](https://github.com/SikhoNow/data-analyst-roadmap) |
 | **SQL practice problems** with Indian business scenarios, hints and tested solutions | [SikhoNow/sql-practice-problems](https://github.com/SikhoNow/sql-practice-problems) · [run in browser](https://sikhonow.in/sql-practice) |
 | **Portfolio projects** with business questions, resume bullets and interview questions | [SikhoNow/data-analyst-portfolio-projects](https://github.com/SikhoNow/data-analyst-portfolio-projects) · [guides](https://sikhonow.in/projects) |
+| **SQL cheatsheet** with real outputs for every query | [SikhoNow/sql-cheatsheet-for-data-analysts](https://github.com/SikhoNow/sql-cheatsheet-for-data-analysts) |
+| **Excel and Google Sheets formulas** cheatsheet | [SikhoNow/excel-formulas-for-data-analysts](https://github.com/SikhoNow/excel-formulas-for-data-analysts) |
+| **Power BI DAX** cheatsheet and measures | [SikhoNow/power-bi-dax-cheatsheet](https://github.com/SikhoNow/power-bi-dax-cheatsheet) |
+| **pandas notebooks** you can run in Colab | [SikhoNow/pandas-for-data-analysts](https://github.com/SikhoNow/pandas-for-data-analysts) |
+| **Interview questions** with model answers | [SikhoNow/data-analyst-interview-questions](https://github.com/SikhoNow/data-analyst-interview-questions) |
 | **Practice datasets** (synthetic, CC BY 4.0): kirana sales, UPI transactions, food delivery, HR attrition, e-commerce, campus placements | [SikhoNow/datasets](https://github.com/SikhoNow/datasets) |
 | **Data analytics glossary**: 60 terms with working examples | [SikhoNow/data-analytics-glossary](https://github.com/SikhoNow/data-analytics-glossary) · [web](https://sikhonow.in/glossary) |
 | **Awesome data analyst resources**: curated free learning resources | [SikhoNow/awesome-data-analyst-resources](https://github.com/SikhoNow/awesome-data-analyst-resources) |
